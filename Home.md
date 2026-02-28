@@ -25,7 +25,38 @@ This is to be tested
 
 ## Possible metadata tags:
 
-- **author**: author of the story. May be more than one author per story
-- **title**: title of the story. May be repeated if found in multiple places (on line and in collections / anthologies / magazine)
-- **anchor**: anchor link. Used when linking to a story (via the anchor) found in a collection / anthology / magazine.
-- **entry**: start of an entry. Used to separate multiple entries (containing author / title / anchor) in a file. Meant for multiple entries in a collection / anthology / magazine
+- **title**: title of the story. May be repeated if found in multiple places (on line and in collections / anthologies / magazine). Must be present.
+- **author**: author of the story. May be more than one author per story. At least one must be present.
+- **anchor**: anchor link. Used when linking to a story (via the anchor) found in a collection / anthology / magazine. Optional in other context.
+- **entry**: start of an entry. Used to separate multiple entries (containing author / title / anchor) in a file. Meant for multiple entries in a collection / anthology / magazine.
+
+### Examples of tags:
+
+#### On-line short story:
+
+```
+[_metadata_:author]: # "Smith Smith"
+[_metadata_:title]: # "A story"
+```
+
+#### Collection of stories:
+
+The collection has:
+
+```
+- [Story 1](#Story1) by Smith Smith
+- [Story 2](#Story2) by Jane Jane
+```
+
+Metadata entries:
+
+```
+[_metadata_:entry]: # "1"
+[_metadata_:title]: # "Story 1"
+[_metadata_:author]: # "Smith Smith"
+[_metadata_:anchor]: # "Story1"
+[_metadata_:entry]: # "2"
+[_metadata_:title]: # "Story 2"
+[_metadata_:author]: # "Jane Jane"
+[_metadata_:anchor]: # "Story2"
+```
