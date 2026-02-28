@@ -51,11 +51,11 @@ The collection has:
 Metadata entries:
 
 ```
-[entry]: # "1"
+[entry]: #
 [title]: # "Story 1"
 [author]: # "Smith Smith"
 [anchor]: # "Story1"
-[entry]: # "2"
+[entry]: #
 [title]: # "Story 2"
 [author]: # "Jane Jane"
 [anchor]: # "Story2"
