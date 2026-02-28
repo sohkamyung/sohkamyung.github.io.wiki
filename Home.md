@@ -60,3 +60,12 @@ Metadata entries:
 [_metadata_:author]: # "Jane Jane"
 [_metadata_:anchor]: # "Story2"
 ```
+
+[_metadata_:entry]: # "1"
+[_metadata_:title]: # "Story 1"
+[_metadata_:author]: # "Smith Smith"
+[_metadata_:anchor]: # "Story1"
+[_metadata_:entry]: # "2"
+[_metadata_:title]: # "Story 2"
+[_metadata_:author]: # "Jane Jane"
+[_metadata_:anchor]: # "Story2"
