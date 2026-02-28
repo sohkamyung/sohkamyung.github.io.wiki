@@ -63,6 +63,15 @@ Metadata entries:
 [anchor]: # "Story2"
 ```
 
+# Ignoring directories
+
+Github Pages should ignore directories (like backend database directories) when generated pages.
+
+Two ways to make Github Pages [ignore directories](https://stackoverflow.com/questions/40104627/ignore-a-path-on-a-github-pages-site):
+
+- add an underscore `_` to the directory name
+- add an `exclude` setting to `_config.yml`
+
 [entry]: #
 [title]: # "Story 1"
 [author]: # "Smith Smith"
