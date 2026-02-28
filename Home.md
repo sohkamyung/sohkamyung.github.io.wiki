@@ -35,8 +35,8 @@ This is to be tested
 #### On-line short story:
 
 ```
-[_metadata_:author]: # "Smith Smith"
-[_metadata_:title]: # "A story"
+[author]: # "Smith Smith"
+[title]: # "A story"
 ```
 
 #### Collection of stories:
@@ -51,21 +51,21 @@ The collection has:
 Metadata entries:
 
 ```
-[_metadata_:entry]: # "1"
-[_metadata_:title]: # "Story 1"
-[_metadata_:author]: # "Smith Smith"
-[_metadata_:anchor]: # "Story1"
-[_metadata_:entry]: # "2"
-[_metadata_:title]: # "Story 2"
-[_metadata_:author]: # "Jane Jane"
-[_metadata_:anchor]: # "Story2"
+[entry]: # "1"
+[title]: # "Story 1"
+[author]: # "Smith Smith"
+[anchor]: # "Story1"
+[entry]: # "2"
+[title]: # "Story 2"
+[author]: # "Jane Jane"
+[anchor]: # "Story2"
 ```
 
-[_metadata_:entry]: # "1"
-[_metadata_:title]: # "Story 1"
-[_metadata_:author]: # "Smith Smith"
-[_metadata_:anchor]: # "Story1"
-[_metadata_:entry]: # "2"
-[_metadata_:title]: # "Story 2"
-[_metadata_:author]: # "Jane Jane"
-[_metadata_:anchor]: # "Story2"
+[entry]: #
+[title]: # "Story 1"
+[author]: # "Smith Smith"
+[anchor]: # "Story1"
+[entry]: #
+[title]: # "Story 2"
+[author]: # "Jane Jane"
+[anchor]: # "Story2"
