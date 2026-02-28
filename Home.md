@@ -25,8 +25,10 @@ This is to be tested
 
 ## Possible metadata tags:
 
-- **title**: title of the story. May be repeated if found in multiple places (on line and in collections / anthologies / magazine). Must be present.
+- **title**: title of the short story. May be repeated if found in multiple places (online and in collections / anthologies / magazine). Must be present.
+- **book**: title of the book. It may contain multiple **title** stories.
 - **author**: author of the story. May be more than one author per story. At least one must be present.
+- **editor**: editor of the book. Maybe more than one editor per story. At least one must be present.
 - **anchor**: anchor link. Used when linking to a story (via the anchor) found in a collection / anthology / magazine. Optional in other context.
 - **entry**: start of an entry. Used to separate multiple entries (containing author / title / anchor) in a file. Meant for multiple entries in a collection / anthology / magazine.
 
