@@ -25,18 +25,19 @@ This is to be tested
 
 ## Possible metadata tags:
 
+- **entry**: (**required**) start of an entry. Also used to separate multiple entries (containing author / title / anchor) in a file for short stories in an anthology / collection.
 - **title**: title of the short story. May be repeated if found in multiple places (online and in collections / anthologies / magazine). Must be present.
-- **book**: title of the book. It may contain multiple **title** stories.
+- **book**: title of the book. Multiple **title** entries can follow in an anthology / collection.
 - **author**: author of the story. May be more than one author per story. At least one must be present.
 - **editor**: editor of the book. Maybe more than one editor per story. At least one must be present.
 - **anchor**: anchor link. Used when linking to a story (via the anchor) found in a collection / anthology / magazine. Optional in other context.
-- **entry**: start of an entry. Used to separate multiple entries (containing author / title / anchor) in a file. Meant for multiple entries in a collection / anthology / magazine.
 
 ### Examples of tags:
 
 #### On-line short story:
 
 ```
+[entry]: #
 [author]: # "Smith Smith"
 [title]: # "A story"
 ```
@@ -65,7 +66,7 @@ Metadata entries:
 
 # Ignoring directories
 
-Github Pages should ignore directories (like backend database directories) when generated pages.
+Github Pages should ignore directories (like directory containing the backend database) when generated pages.
 
 Two ways to make Github Pages [ignore directories](https://stackoverflow.com/questions/40104627/ignore-a-path-on-a-github-pages-site):
 
