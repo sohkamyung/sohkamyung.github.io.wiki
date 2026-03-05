@@ -26,7 +26,7 @@ This is to be tested
 ## Possible metadata tags:
 
 - **entry**: (**required**) start of an entry. Also used to separate multiple entries (containing author / title / anchor) in a file for short stories in an anthology / collection.
-- **title**: title of the short story. May be repeated if found in multiple places (online and in collections / anthologies / magazine). Must be present.
+- **title**: title of the short story. May be repeated if found in multiple places. Must be present.
 - **book**: title of the book. Multiple **title** entries can follow in an anthology / collection.
 - **author**: author of the story. May be more than one author per story. At least one must be present.
 - **editor**: editor of the book. Maybe more than one editor per story. At least one must be present.
@@ -44,16 +44,19 @@ This is to be tested
 
 #### Collection of stories:
 
-The collection has:
+The anthology "Best Stories", edited by Editor Editor, has:
 
 ```
 - [Story 1](#Story1) by Smith Smith
-- [Story 2](#Story2) by Jane Jane
+- [Story 2](#Story2) by Jane Jane and Joe Joe
 ```
 
 Metadata entries:
 
 ```
+[entry]: #
+[book]: # "Best Stories"
+[editor]: "Editor Editor"
 [entry]: #
 [title]: # "Story 1"
 [author]: # "Smith Smith"
@@ -61,8 +64,12 @@ Metadata entries:
 [entry]: #
 [title]: # "Story 2"
 [author]: # "Jane Jane"
+[author]: # "Joe Joe"
 [anchor]: # "Story2"
 ```
+
+> [!NOTE]
+> A story can have multiple entries spread over multiple locations, since it can appear multiple times in a magazine, on-line, or anthology
 
 # Ignoring directories
 
