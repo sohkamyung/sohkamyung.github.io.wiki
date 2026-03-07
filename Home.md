@@ -82,17 +82,29 @@ Short stories:
   [
     {
       "title": "Title 1",
-      "location":
-      {
-        "online": "<path to file>",
-      },
+      "ref":
+      [
+        {
+          "type": "online"
+          "location": "<path to file>",
+        }
+      ],
       "title": "Title 2",
-      "location":
-      {
-        "online": "<path to file>",
-        "collection": "<path to file>#anchor-id",
-        "anthology:  "<path to file>#anchor-id"
-      }
+      "ref":
+      [
+        {
+          "type": "online"
+          "location": "<path to file>"
+        },
+        {
+          "type": "collection",
+          "location": "<path to file>#anchor-id"
+        },
+        {
+          "type": "anthology",
+          "location": "<path to file>#anchor-id"
+        }
+      ]
     }
   ]
 }
