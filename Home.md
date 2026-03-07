@@ -71,6 +71,36 @@ Metadata entries:
 > [!NOTE]
 > A story can have multiple entries spread over multiple locations, since it can appear multiple times in a magazine, on-line, or anthology
 
+### Example JSON databases from entries
+
+Short stories:
+
+```
+{
+  author: "Author 1",
+  titles:
+  [
+    {
+      "title": "Title 1",
+      "location":
+      {
+        "online": "<path to file>",
+      },
+      "title": "Title 2",
+      "location":
+      {
+        "online": "<path to file>",
+        "collection": "<path to file>#anchor-id",
+        "anthology:  "<path to file>#anchor-id"
+      }
+    }
+  ]
+}
+```
+
+> [!NOTE]
+> Yet to be verified if JSON is valid
+
 # Ignoring directories
 
 Github Pages should ignore directories (like directory containing the backend database) when generated pages.
